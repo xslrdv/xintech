@@ -1,4 +1,4 @@
-# ⚛️ X in Tech
+# ⚙️ X in Tech
 A **Minecraft** core mod for **NeoForge** that serves as the foundation for the **X in Tech** modular ecosystem - a balanced, industrial-style tech series designed to let you build your own custom tech experience piece by piece. While **X in Tech** is required as the shared base for all **X in Tech** modules, every addon remains completely optional, allowing you to install only the mechanics you want.
 
 > ⚠️ **Early Development:** This mod is in active development and requires testing across its many features - *feedback* and bug reports are always welcome and will directly guide future fixes, improvements, and new content.
