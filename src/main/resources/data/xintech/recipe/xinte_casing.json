@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:deepslate",
+    "xintech:xinte_ingot"
+  ],
+  "result": {
+    "id": "xintech:xinte_casing",
+    "count": 1
+  }
+}

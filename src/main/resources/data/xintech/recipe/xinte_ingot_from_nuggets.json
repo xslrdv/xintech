@@ -1,0 +1,16 @@
+{
+  "type": "xintech:tool_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NNN",
+    "NNN"
+  ],
+  "key": {
+    "N": "xintech:xinte_nugget"
+  },
+  "result": {
+    "id": "xintech:xinte_ingot",
+    "count": 1
+  }
+}

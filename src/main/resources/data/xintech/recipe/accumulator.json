@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "GXG",
+    "RCR"
+  ],
+  "key": {
+    "X": "xintech:xinte_ingot",
+    "G": "minecraft:gold_nugget",
+    "R": "minecraft:redstone",
+    "C": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "xintech:accumulator",
+    "count": 1
+  }
+}

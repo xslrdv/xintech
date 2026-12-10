@@ -1,0 +1,12 @@
+{
+  "itemGroup.xintech.main": "X in Tech",
+  "key.category.xintech.main": "X in Tech",
+
+  "item.xintech.xinte_dust": "Ксинтовая пыль",
+  "item.xintech.xinte_ingot": "Ксинтовый слиток",
+  "item.xintech.xinte_nugget": "Кусочек ксинта",
+  "block.xintech.xinte_casing": "Ксинтовый корпус",
+  "item.xintech.microchip": "Микросхема",
+  "item.xintech.accumulator": "Аккумулятор",
+  "item.xintech.module_base": "Основа модуля"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GRG",
+    "GXG",
+    "GCG"
+  ],
+  "key": {
+    "G": "minecraft:gold_nugget",
+    "X": "xintech:xinte_ingot",
+    "R": "minecraft:redstone",
+    "C": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "xintech:microchip",
+    "count": 1
+  }
+}

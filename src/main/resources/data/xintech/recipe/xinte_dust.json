@@ -1,0 +1,15 @@
+{
+  "type": "xintech:tool_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#minecraft:pickaxes",
+    "minecraft:flint",
+    "minecraft:iron_ingot",
+    "minecraft:bone_meal",
+    "#minecraft:coals"
+  ],
+  "result": {
+    "id": "xintech:xinte_dust",
+    "count": 1
+  }
+}

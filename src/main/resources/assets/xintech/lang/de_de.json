@@ -1,0 +1,12 @@
+{
+  "itemGroup.xintech.main": "X in Tech",
+  "key.category.xintech.main": "X in Tech",
+
+  "item.xintech.xinte_dust": "Xintstaub",
+  "item.xintech.xinte_ingot": "Xintbarren",
+  "item.xintech.xinte_nugget": "Xintklumpen",
+  "block.xintech.xinte_casing": "Xintgehäuse",
+  "item.xintech.microchip": "Mikrochip",
+  "item.xintech.accumulator": "Akkumulator",
+  "item.xintech.module_base": "Modulbasis"
+}

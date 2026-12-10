@@ -1,0 +1,12 @@
+{
+  "itemGroup.xintech.main": "X in Tech",
+  "key.category.xintech.main": "X in Tech",
+
+  "item.xintech.xinte_dust": "Pył ksyntowy",
+  "item.xintech.xinte_ingot": "Sztabka ksyntu",
+  "item.xintech.xinte_nugget": "Bryłka ksyntu",
+  "block.xintech.xinte_casing": "Obudowa ksyntowa",
+  "item.xintech.microchip": "Mikroukład",
+  "item.xintech.accumulator": "Akumulator",
+  "item.xintech.module_base": "Baza modułu"
+}

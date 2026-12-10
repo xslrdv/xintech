@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "xintech:xinte_ingot"
+  ],
+  "result": {
+    "id": "xintech:xinte_nugget",
+    "count": 9
+  }
+}

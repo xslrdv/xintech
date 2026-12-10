@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "xintech:xinte_dust",
+  "result": { "id": "xintech:xinte_ingot" },
+  "experience": 0.1,
+  "cookingtime": 200
+}
