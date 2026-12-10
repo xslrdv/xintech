@@ -18,7 +18,7 @@ A **Minecraft** core mod for **NeoForge** that serves as the foundation for the 
 
 All modules below require **X in Tech** to run and can be mixed and matched in any combination:
 
-* **⚛️ [X in Tech: Disintegrator](https://www.curseforge.com/minecraft/mc-mods/xintech-disintegrator)** on CurseForge - Energy-powered multi-tool with modular upgrades.
+* **⚛️ X in Tech: Disintegrator** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/xintech-disintegrator)) - Energy-powered multi-tool, customizable with modular upgrades.
 
 ---
 
