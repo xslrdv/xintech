@@ -7,7 +7,7 @@ A **Minecraft** core mod for **NeoForge** that serves as the foundation for the 
 
 ## 💡 Why X in Tech?
 
-* **🧩 True Modularity:** Serves as the lightweight foundation required by all **X in Tech** modules — start with the core and expand your world only with the mechanics you actually want.
+* **🧩 True Modularity:** Serves as the lightweight foundation required by all **X in Tech** modules - start with the core and expand your world only with the mechanics you actually want.
 * **⚡ Unified Tech Standard:** Standardizes Forge Energy (FE) handling, shared resources, and progression across every addon in the lineup.
 * **⚖️ Balanced, Non-Cheaty Gameplay:** Honest resource costs and well-paced progression ensure every module feels rewarding without breaking survival balance.
 * **🏭 Cohesive Industrial Style:** A clean, unified visual and mechanical identity across all **X in Tech** mods.
