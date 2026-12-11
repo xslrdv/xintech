@@ -1,6 +1,6 @@
 /*
  * X in Tech - The core foundation for the X in Tech modular series - a balanced, industrial-style tech ecosystem where you install only the modules you want.
-
+ * Copyright (C) 2026 xslrdv
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published
